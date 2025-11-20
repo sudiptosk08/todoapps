@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Taskapp</string>
+    <!-- Replace with your actual Facebook App ID -->
+    <string name="facebook_app_id">YOUR_APP_ID</string>
+    <!-- Replace with your actual Facebook Client Token -->
+    <string name="facebook_client_token">YOUR_CLIENT_TOKEN</string>
+</resources>
+
